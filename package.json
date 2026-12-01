@@ -1,0 +1,14 @@
+{
+  "name": "mf-btc-race-24h-02",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic long-only cbBTC trend bot for the make.fun 24h BTC race",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
